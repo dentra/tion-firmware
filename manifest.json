@@ -29,6 +29,13 @@
     "sha1": "3114957bfa57d80646995effa311f5983d2429c7"
   },
   {
+    "type": "4s",
+    "code": "04C7",
+    "path": "firmware_4s_04C7.bin",
+    "size": 121846,
+    "sha1": "7372f0ee094d10a0872e3ca875a75049039f5bfa"
+  },
+  {
     "type": "lt",
     "code": "054B",
     "like": true,
